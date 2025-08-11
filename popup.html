@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Asana SLA Extension</title>
+  <style>
+    body {
+      width: 300px;
+      padding: 15px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+    .container {
+      background: #fff;
+    }
+    h1 {
+      font-size: 16px;
+      color: #333;
+      margin: 0 0 15px 0;
+    }
+    .status {
+      padding: 10px;
+      border-radius: 4px;
+      margin-bottom: 15px;
+    }
+    .status.error {
+      background: #ffebee;
+      color: #c62828;
+    }
+    .status.success {
+      background: #e8f5e9;
+      color: #2e7d32;
+    }
+    .instructions {
+      font-size: 14px;
+      color: #666;
+      line-height: 1.4;
+    }
+    .instructions ul {
+      margin: 10px 0;
+      padding-left: 20px;
+    }
+    .instructions li {
+      margin-bottom: 5px;
+    }
+    .button {
+      display: inline-block;
+      background: #4CAF50;
+      color: white;
+      text-decoration: none;
+      padding: 8px 16px;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+    .button:hover {
+      background: #45a049;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Asana SLA Extension</h1>
+    
+    <div id="status" class="status"></div>
+    
+    <div class="instructions">
+      <p>Это расширение показывает оставшееся время SLA для задач в Asana.</p>
+      <ul>
+        <li>Зеленый: более 50% времени осталось</li>
+        <li>Оранжевый: менее 50% времени осталось</li>
+        <li>Красный: время истекло</li>
+      </ul>
+      <a href="options.html" class="button" target="_blank">Настройки</a>
+    </div>
+  </div>
+
+  <script type="module" src="src/popup.ts"></script>
+</body>
+</html> 

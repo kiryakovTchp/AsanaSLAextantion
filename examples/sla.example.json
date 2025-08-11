@@ -1,0 +1,7 @@
+[
+  { "name": "Backlog", "days": 15 },
+  { "name": "In Progress", "days": 7 },
+  { "name": "Review", "days": 3 },
+  { "name": "Done", "days": null }
+]
+

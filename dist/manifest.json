@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "Asana SLA Extension",
+  "version": "1.0.0",
+  "description": "Отслеживание SLA для задач в Asana",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://app.asana.com/*"
+  ],
+  "content_scripts": [
+    {
+      "js": [
+        "assets/content.ts-loader-CYAclIYz.js"
+      ],
+      "matches": [
+        "https://app.asana.com/*"
+      ],
+      "css": [
+        "content.css",
+        "assets/content-DFnR4F1y.css"
+      ]
+    }
+  ],
+  "options_page": "options.html",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "web_accessible_resources": [
+    {
+      "matches": [
+        "https://app.asana.com/*"
+      ],
+      "resources": [
+        "assets/storage-DnR9DUTW.js",
+        "assets/content-B0WZNy8Z.js"
+      ],
+      "use_dynamic_url": false
+    }
+  ]
+}

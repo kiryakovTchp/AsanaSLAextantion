@@ -1,0 +1,23 @@
+{
+  "name": "asana-sla-extension",
+  "version": "1.0.0",
+  "description": "Chrome extension for tracking SLA in Asana tasks",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build && npm run copy-static",
+    "copy-static": "cpx \"content.css\" dist/",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lit": "^3.1.0"
+  },
+  "devDependencies": {
+    "@crxjs/vite-plugin": "^2.0.0-beta.23",
+    "@types/chrome": "^0.0.260",
+    "@types/node": "^20.11.0",
+    "cpx": "^1.5.0",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.10",
+    "vite-plugin-static-copy": "^3.0.0"
+  }
+}
